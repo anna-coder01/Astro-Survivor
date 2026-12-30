@@ -2,6 +2,10 @@
 
 Astro Survivor is a fast-paced sci-fi space survival game where every second tests your reflexes and decision-making. Navigate through the dangers of deep space, survive increasingly intense waves of enemies, and push your skills to achieve the highest score. Every run is a new challenge with escalating difficulty and rewarding progression.
 
+## Play the Game
+
+[Play Astro Survivor on Game Jolt](https://gamejolt.com/games/astro-survivor/1094259)
+
 ## Features
 
 - Dynamic enemy waves with different types of incoming threats.
