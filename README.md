@@ -25,6 +25,4 @@ All original code, design, and original assets in this game are licensed under t
 Some audio and video assets are used under separate third-party licenses and are excluded from this Creative Commons license.
 
 ## Play the Game
-
-https://github.com/user-attachments/assets/0f8cf77f-643c-462a-a9c4-84f49d53c927
 [Play Astro Survivor on Game Jolt](https://gamejolt.com/games/astro-survivor/1094259)
