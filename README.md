@@ -28,6 +28,3 @@ Some audio and video assets are used under separate third-party licenses and are
 ## Play the Game
 
 [Play Astro Survivor on Game Jolt](https://gamejolt.com/games/astro-survivor/1094259)
-
----
-`#survival` `#action` `#arcade` `#scifi`
